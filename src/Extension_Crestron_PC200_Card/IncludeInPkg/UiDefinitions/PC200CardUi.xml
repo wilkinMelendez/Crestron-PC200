@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uidefinition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://prd-use-rad-assets.azurewebsites.net/ExtensionsSchemaDefinition.xsd">
+  <version ver="3.0" />
+  <tile icon="{TileIcon}" status="{TileStatus}" navigation="show:main" showinhomepage="#false" showinroompage="#true" />
+  <layouts>
+    <layout id="main" isdefaultlayout="#true" title="^AppTitle" subtitle="{TileStatus}">
+      <controls>
+        <subheader id="overviewHeader" label="^OverviewSection" />
+        <textdisplay id="overviewDisplay" title="^SystemSummary" line1label="{ActiveBanksSummary}" line2label="{FaultStatus}" line3label="{SwitchedBankInfo}" />
+        <buttongroup>
+          <button id="allOnBtn" label="^AllOn" action="command:AllOn" />
+          <button id="allOffBtn" label="^AllOff" navigation="showalert:confirmAllOff" />
+          <button id="cycleAllBtn" label="^CycleAll" navigation="showalert:confirmCycleAll" />
+        </buttongroup>
+
+        <subheader id="banksHeader" label="^BanksSection" />
+        <controlgroup>
+          <toggle id="bank1Toggle" label="{Bank1Name}" secondarylabel="{Bank1Status}" value="{Bank1State}" />
+          <button id="bank1CycleBtn" label="^CycleBank" navigation="showalert:confirmCycleBank1" />
+        </controlgroup>
+        <controlgroup>
+          <toggle id="bank2Toggle" label="{Bank2Name}" secondarylabel="{Bank2Status}" value="{Bank2State}" />
+          <button id="bank2CycleBtn" label="^CycleBank" navigation="showalert:confirmCycleBank2" />
+        </controlgroup>
+        <controlgroup>
+          <toggle id="bank3Toggle" label="{Bank3Name}" secondarylabel="{Bank3Status}" value="{Bank3State}" />
+          <button id="bank3CycleBtn" label="^CycleBank" navigation="showalert:confirmCycleBank3" />
+        </controlgroup>
+      </controls>
+    </layout>
+  </layouts>
+  <alerts>
+    <confirmation id="confirmAllOff" messagelabel="^ConfirmAllOffMessage" cancelbuttonlabel="^Cancel" proceedbuttonlabel="^AllOff" proceedaction="command:AllOff" />
+    <confirmation id="confirmCycleAll" messagelabel="^ConfirmCycleAllMessage" cancelbuttonlabel="^Cancel" proceedbuttonlabel="^CycleAll" proceedaction="command:CycleAll" />
+    <confirmation id="confirmCycleBank1" messagelabel="^ConfirmCycleBank1Message" cancelbuttonlabel="^Cancel" proceedbuttonlabel="^CycleBank" proceedaction="command:CycleBank1" />
+    <confirmation id="confirmCycleBank2" messagelabel="^ConfirmCycleBank2Message" cancelbuttonlabel="^Cancel" proceedbuttonlabel="^CycleBank" proceedaction="command:CycleBank2" />
+    <confirmation id="confirmCycleBank3" messagelabel="^ConfirmCycleBank3Message" cancelbuttonlabel="^Cancel" proceedbuttonlabel="^CycleBank" proceedaction="command:CycleBank3" />
+  </alerts>
+</uidefinition>

@@ -1,0 +1,117 @@
+{
+  "CrestronSerialDeviceApi": {
+    "DeviceSupport": {},
+    "DeviceSupport2": [],
+    "GeneralInformation": {
+      "DeviceType": "Outlet",
+      "Manufacturer": "Crestron",
+      "BaseModel": "PC-200 Card",
+      "VersionDate": "2026-12-07 13:10:00.000",
+      "DriverVersion": "1.0.0",
+      "SdkVersion": "16.00.000",
+      "Description": "Crestron Home UI Card Extension Driver for Crestron PC-200 Power Conditioner & Controller (3 controllable outlet banks, power cycle with confirmation, fault indicator, and Actions & Events bridge)",
+      "Guid": "f3a18c42-9b6d-4e5a-8c2f-3d71a4e0b912",
+      "DependencyGroup": "",
+      "Developer": {
+        "Company": "Wilkin Melendez",
+        "Contact": "Wilkin Melendez",
+        "Email": "support@example.com",
+        "Website": "https://github.com/wilkinMelendez/Crestron-PC200",
+        "PhoneNumber": "000-000-0000"
+      },
+      "ExtensionDeviceData": {
+        "IsExtensionDevice": true,
+        "IsMediaDevice": false,
+        "IsMediaSource": false
+      },
+      "SupportedSeries": [
+        "PC-200"
+      ],
+      "SupportedModels": [
+        "PC-200 Card",
+        "PC-200"
+      ]
+    },
+    "Api": {
+      "Communication": {
+        "CommunicationType": 5,
+        "Protocol": -1,
+        "Baud": -1,
+        "Parity": -1,
+        "HwHandshake": -1,
+        "SwHandshake": -1,
+        "DataBits": 0,
+        "StopBits": -1,
+        "Port": 0,
+        "EnableAutoPolling": false,
+        "EnableAutoReconnect": false,
+        "TimeBetweenCommands": 250,
+        "ResponseTimeout": 3000,
+        "WaitForResponse": false,
+        "IpProtocol": 0,
+        "IsUserAdjustable": false,
+        "Authentication": {
+          "Type": "None",
+          "Required": false
+        },
+        "IsSecure": false,
+        "UserAdjustableProperties": [],
+        "DeviceId": 0
+      }
+    },
+    "UserAttributes": [
+      {
+        "TypeName": "Custom",
+        "ParameterId": "Bank1Name",
+        "Label": "Bank 1 Name (Delayed On 1)",
+        "Description": "Display name shown on the card for Outlet Bank 1 (e.g., Amplifier, Network Switch).",
+        "Persistent": true,
+        "RequiredForConnection": "None",
+        "Data": {
+          "DataType": "String",
+          "Mask": "",
+          "DefaultValue": "Bank 1 (Delayed On 1)"
+        }
+      },
+      {
+        "TypeName": "Custom",
+        "ParameterId": "Bank2Name",
+        "Label": "Bank 2 Name (Delayed On 2)",
+        "Description": "Display name shown on the card for Outlet Bank 2 (e.g., Sources, Apple TV).",
+        "Persistent": true,
+        "RequiredForConnection": "None",
+        "Data": {
+          "DataType": "String",
+          "Mask": "",
+          "DefaultValue": "Bank 2 (Delayed On 2)"
+        }
+      },
+      {
+        "TypeName": "Custom",
+        "ParameterId": "Bank3Name",
+        "Label": "Bank 3 Name (Delayed On 3)",
+        "Description": "Display name shown on the card for Outlet Bank 3 (e.g., DSP, Projector).",
+        "Persistent": true,
+        "RequiredForConnection": "None",
+        "Data": {
+          "DataType": "String",
+          "Mask": "",
+          "DefaultValue": "Bank 3 (Delayed On 3)"
+        }
+      },
+      {
+        "TypeName": "Custom",
+        "ParameterId": "SwitchedBankLabel",
+        "Label": "Always-On Bank Label (Switched On 1)",
+        "Description": "Informational label shown for the non-remotely-switched rear bank (SWITCHED ON 1).",
+        "Persistent": true,
+        "RequiredForConnection": "None",
+        "Data": {
+          "DataType": "String",
+          "Mask": "",
+          "DefaultValue": "Switched On 1 (Always On)"
+        }
+      }
+    ]
+  }
+}
